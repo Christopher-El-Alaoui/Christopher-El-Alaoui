@@ -30,7 +30,7 @@ fokus:
   - SAP & Enterprise-Systeme
   - Full-Stack-Entwicklung
 motto: "Business verstehen, Technik bauen."
-```
+
 
 - Ich studiere **Wirtschaftsinformatik** an der **DHBW** – genau an der Schnittstelle zwischen Business und IT
 - Schwerpunkt **KI**: LLMs, Agenten, Prompt Engineering und KI-gestützte Tools
@@ -38,7 +38,7 @@ motto: "Business verstehen, Technik bauen."
 - Ich interessiere mich für **SAP** und wie große Unternehmen ihre Prozesse digitalisieren
 - Am liebsten code ich mit **Java**, **Python** und **TypeScript**
 - Am besten erreichst du mich über [LinkedIn](https://www.linkedin.com/in/christopher-el-alaoui)
-
+```
 ---
 
 ## KI & Machine Learning
