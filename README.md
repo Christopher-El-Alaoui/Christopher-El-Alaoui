@@ -118,14 +118,9 @@ motto: "Business verstehen, Technik bauen."
 | **Cloud-Apps** | Webanwendungen bauen, containerisieren und in der Cloud deployen |
 | **SAP** | Einstieg in SAP S/4HANA, BTP und ABAP |
 | **Webentwicklung** | Full-Stack-Projekte mit Java, TypeScript und modernen Frameworks |
-| **Mobile** | Android-Apps mit Java |
+| **Mobile** | Android-Apps mit Java sowie Angular und Ionic |
 
-## Was ich als Nächstes lerne
 
-- KI-Agenten & Retrieval-Augmented Generation (RAG)
-- Cloud-Zertifizierungen (AWS / Azure)
-- SAP BTP & SAP-KI-Services
-- Kubernetes & Infrastructure as Code
 
 ---
 
