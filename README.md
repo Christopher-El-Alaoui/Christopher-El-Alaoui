@@ -38,7 +38,7 @@ motto: "Business verstehen, Technik bauen."
 - Ich interessiere mich für **SAP** und wie große Unternehmen ihre Prozesse digitalisieren
 - Am liebsten code ich mit **Java**, **Python** und **TypeScript**
 ```
-[LinkedIn](https://www.linkedin.com/in/christopher-el-alaoui)
+
 ---
 
 ## KI & Machine Learning
