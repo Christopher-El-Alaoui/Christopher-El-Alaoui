@@ -30,13 +30,11 @@ fokus:
   - SAP & Enterprise-Systeme
   - Full-Stack-Entwicklung
 motto: "Business verstehen, Technik bauen."
-
-
-- Ich studiere **Wirtschaftsinformatik** an der **DHBW** – genau an der Schnittstelle zwischen Business und IT
-- Schwerpunkt **KI**: LLMs, Agenten, Prompt Engineering und KI-gestützte Tools
-- Ich baue und deploye Anwendungen in der **Cloud**
-- Ich interessiere mich für **SAP** und wie große Unternehmen ihre Prozesse digitalisieren
-- Am liebsten code ich mit **Java**, **Python** und **TypeScript**
+- Ich studiere Wirtschaftsinformatik an der DHBW, genau an der Schnittstelle zwischen Business und IT
+- Schwerpunkt KI: LLMs, Agenten, Prompt Engineering und KI-gestützte Tools
+- Ich baue und deploye Anwendungen in der Cloud
+- Ich interessiere mich für SAP und wie große Unternehmen ihre Prozesse digitalisieren
+- Am liebsten code ich mit Java, Python und TypeScript
 ```
 
 ---
