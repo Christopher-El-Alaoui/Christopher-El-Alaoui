@@ -37,8 +37,8 @@ motto: "Business verstehen, Technik bauen."
 - Ich baue und deploye Anwendungen in der **Cloud**
 - Ich interessiere mich für **SAP** und wie große Unternehmen ihre Prozesse digitalisieren
 - Am liebsten code ich mit **Java**, **Python** und **TypeScript**
-- Am besten erreichst du mich über [LinkedIn](https://www.linkedin.com/in/christopher-el-alaoui)
 ```
+[LinkedIn](https://www.linkedin.com/in/christopher-el-alaoui)
 ---
 
 ## KI & Machine Learning
